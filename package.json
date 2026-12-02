@@ -49,7 +49,7 @@
       "handlebars": "4.7.10"
     },
     "@strapi/core": {
-      "undici": "8.12.2"
+      "undici": "8.12.4"
     },
     "@graphql-tools/utils": "12.0.4",
     "dompurify": "^3.5.0",
