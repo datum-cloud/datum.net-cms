@@ -54,10 +54,10 @@
     "@graphql-tools/utils": "12.0.4",
     "dompurify": "^3.5.0",
     "koa-body": {
-      "zod": "3.25.76"
+      "zod": "4.6.6"
     },
     "koa-session": {
-      "zod": "3.25.76"
+      "zod": "4.6.6"
     },
     "markdown-it": "^14.3.3",
     "nodemailer": "10.1.7",
