@@ -1,0 +1,42 @@
+src/api/article/content-types/article/schema.json
+  s_b09e5957efb80b::t_22f64dba50100a 45-54
+src/api/tag/content-types/tag/schema.json
+  s_b09e5957efb80b::t_c4bbf60aa66514 1-32
+src/api/tag/controllers/tag.js
+  s_b09e5957efb80b::t_97aa73acefa133 1-9
+src/api/tag/routes/tag.js
+  s_b09e5957efb80b::t_283396383ac33c 1-9
+src/api/tag/services/tag.js
+  s_b09e5957efb80b::t_f13a7863cb8678 1-9
+types/generated/contentTypes.d.ts
+  s_f6b5eeb50e599a::t_be1b7f711e302d 468,480,692-721,1321
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "212b8707d8f2a0d1bfb5274387a2dc57e4731ff2",
+  "prompts": {},
+  "humans": {
+    "h_c7951bc64db670": {
+      "author": "AriaEdo <aria.edo@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_b09e5957efb80b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7a4a2790-3b57-464a-a9eb-89c03a165d8d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "AriaEdo <aria.edo@gmail.com>"
+    },
+    "s_f6b5eeb50e599a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bee1d2c0-d5c2-412e-ad68-836e42d1c419",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "AriaEdo <aria.edo@gmail.com>"
+    }
+  }
+}
