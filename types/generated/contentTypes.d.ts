@@ -693,7 +693,7 @@ export interface ApiTagTag extends Struct.CollectionTypeSchema {
   collectionName: 'tags';
   info: {
     description: 'Topic tags for blog posts (product lines and themes)';
-    displayName: 'Tag';
+    displayName: 'Blog Topic';
     pluralName: 'tags';
     singularName: 'tag';
   };
