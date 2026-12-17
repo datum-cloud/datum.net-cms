@@ -4,7 +4,7 @@
   "info": {
     "singularName": "tag",
     "pluralName": "tags",
-    "displayName": "Tag",
+    "displayName": "Blog Topic",
     "description": "Topic tags for blog posts (product lines and themes)"
   },
   "options": {
