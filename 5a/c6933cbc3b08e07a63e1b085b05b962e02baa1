@@ -1,0 +1,21 @@
+package.json
+  s_3aa87df3ec8b46::t_a37d6c93b5ab97 68,75-85
+package-lock.json
+  s_3aa87df3ec8b46::t_a42c0b6c80eb39 2248-2250,2253,10664-10666,10669,10672,12604-12606,12609,16638-16640,18965-18967,20007-20009,20795-20797,20804
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5ac6933cbc3b08e07a63e1b085b05b962e02baa1",
+  "prompts": {},
+  "sessions": {
+    "s_3aa87df3ec8b46": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f0e0a087-2690-4d4c-9f16-6d7b86bf1ca8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "AriaEdo <aria.edo@gmail.com>"
+    }
+  }
+}
