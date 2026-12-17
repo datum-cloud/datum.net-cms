@@ -1,0 +1,14 @@
+types/generated/contentTypes.d.ts
+  h_c7951bc64db670 696
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b3908c52a56b151308d50d8118d60f8ee344c86c",
+  "prompts": {},
+  "humans": {
+    "h_c7951bc64db670": {
+      "author": "AriaEdo <aria.edo@gmail.com>"
+    }
+  }
+}
