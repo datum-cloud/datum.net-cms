@@ -60,7 +60,7 @@
     "koa-session": {
       "zod": "3.25.76"
     },
-    "markdown-it": "^14.3.3",
+    "markdown-it": "^14.3.4",
     "nodemailer": "10.1.7",
     "vite": "^6.4.6",
     "webpack-dev-middleware": "7.4.6",
@@ -68,16 +68,16 @@
     "minimatch@^10": "11.0.10",
     "glob@^13": "14.0.6",
     "@strapi/cloud-cli": {
-      "tar": "8.1.5"
+      "tar": "8.1.9"
     },
     "@strapi/data-transfer": {
-      "tar": "8.1.5",
-      "ws": "8.23.1"
+      "tar": "8.1.9",
+      "ws": "8.23.3"
     },
     "semver@7.7.4": "7.8.6",
     "semver@^5": "5.7.3",
     "@modelcontextprotocol/node": {
-      "@hono/node-server": "2.1.6"
+      "@hono/node-server": "2.1.13"
     },
     "@apollo/server": {
       "uuid": "11.1.1"
