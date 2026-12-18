@@ -7,6 +7,8 @@
  */
 
 const BLOG_TYPES = ['Engineering', 'Product', 'Perspectives', 'Community', 'Company'];
+// Blog Types that get their own "latest posts" row on the blog index; editors can toggle it later.
+const SHOW_ROW_ON_BLOG_INDEX = ['Engineering'];
 
 const slugify = (name) =>
   name
@@ -20,11 +22,22 @@ async function seedBlogTypes(app) {
     const existing = await app.documents('api::blog-type.blog-type').findFirst({
       filters: { name },
     });
+    const showRowOnBlogIndex = SHOW_ROW_ON_BLOG_INDEX.includes(name);
     if (existing) {
+      // null = never set (entry predates the field); an editor's explicit choice is kept.
+      if (showRowOnBlogIndex && existing.showRowOnBlogIndex == null) {
+        await app
+          .documents('api::blog-type.blog-type')
+          .update({ documentId: existing.documentId, data: { showRowOnBlogIndex } });
+        console.log(`Turned on the blog index row for "${name}"`);
+        continue;
+      }
       console.log(`Skipping "${name}" (already exists)`);
       continue;
     }
-    await app.documents('api::blog-type.blog-type').create({ data: { name, slug: slugify(name) } });
+    await app
+      .documents('api::blog-type.blog-type')
+      .create({ data: { name, slug: slugify(name), showRowOnBlogIndex } });
     console.log(`Created blog type "${name}"`);
   }
 }

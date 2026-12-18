@@ -22,6 +22,10 @@
       "targetField": "name",
       "required": true
     },
+    "showRowOnBlogIndex": {
+      "type": "boolean",
+      "default": false
+    },
     "articles": {
       "type": "relation",
       "relation": "oneToMany",
