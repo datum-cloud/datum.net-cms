@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "blog_types",
+  "info": {
+    "singularName": "blog-type",
+    "pluralName": "blog-types",
+    "displayName": "Blog Type",
+    "description": "Type of blog post (Engineering, Product, Perspectives, Community, Company)"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name",
+      "required": true
+    },
+    "articles": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::article.article",
+      "mappedBy": "blogType"
+    }
+  }
+}

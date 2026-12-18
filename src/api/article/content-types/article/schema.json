@@ -42,6 +42,12 @@
       "target": "api::category.category",
       "inversedBy": "articles"
     },
+    "blogType": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::blog-type.blog-type",
+      "inversedBy": "articles"
+    },
     "tags": {
       "type": "relation",
       "relation": "manyToMany",
