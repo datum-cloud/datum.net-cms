@@ -57,7 +57,7 @@
     "koa-session": {
       "zod": "3.25.76"
     },
-    "markdown-it": "^14.3.4",
+    "markdown-it": "^14.4.1",
     "nodemailer": "10.1.7",
     "vite": "^6.4.6",
     "webpack-dev-middleware": "7.4.6",
